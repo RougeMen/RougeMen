@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" role="img" aria-label="RougeMen: apps, media tools and PC setup scripts">
+  <rect width="1200" height="280" rx="16" fill="#042c53"/>
+  <g fill="none" stroke="#185fa5" stroke-width="3">
+    <path d="M0 60h150l40 40h70"/>
+    <path d="M0 140h90l30 30h100"/>
+    <path d="M0 220h170l30-30h40"/>
+    <path d="M1200 60h-150l-40 40h-70"/>
+    <path d="M1200 140h-90l-30 30h-100"/>
+    <path d="M1200 220h-170l-30-30h-40"/>
+  </g>
+  <g fill="#85b7eb">
+    <circle cx="264" cy="100" r="7"/>
+    <circle cx="224" cy="170" r="7"/>
+    <circle cx="244" cy="190" r="7"/>
+    <circle cx="936" cy="100" r="7"/>
+    <circle cx="976" cy="170" r="7"/>
+    <circle cx="956" cy="190" r="7"/>
+  </g>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="600" y="148" font-size="92" font-weight="700" fill="#ffffff">RougeMen</text>
+    <text x="600" y="204" font-size="30" fill="#b5d4f4">Apps, media tools and PC setup scripts</text>
+  </g>
+</svg>
